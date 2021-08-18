@@ -1,5 +1,7 @@
 To install, follow this guide:
 # Prerequisites
+## Linux packages
+python3-pandas
 # Hardware Setup
 The following pieces of hardware are used:
 * Raspberry Pi 3B+ V1.3;
